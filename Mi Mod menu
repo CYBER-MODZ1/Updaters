@@ -1,0 +1,18 @@
+{
+"latest_version": "1.2.4",
+"username": "cybermods",
+"version_code": 125,
+"update_title": "New Update Available !",
+"changelog": [
+"Improved UI performance and animations",
+"Added dark mode toggle",
+"Optimized network usage for better speed"
+],
+"update_required": false,
+download_url": "https://www.mediafire.com/file/qhk69evm0lhda86/%F0%9D%91%AA%F0%9D%92%80%F0%9D%91%A9%F0%9D%91%AC%F0%9D%91%B9+%F0%9D%91%B4%F0%9D%91%B6%F0%9D%91%AB%F0%9D%91%BA",
+"mirror_url": "https://miror.examplecdn.net/app/update.apk",
+"getsecret_url": "https://pastebin.com/raw/jnCE22S4",
+"release_date": "2026-09-18",
+"size": "50MB",
+"developer_message": "Update now unete a nuestro geupo",
+}
